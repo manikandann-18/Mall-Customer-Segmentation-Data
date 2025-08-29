@@ -1,4 +1,4 @@
-                                                                                  Mall Customer Segmentation Using K-Means Clustering   
+                                           Mall Customer Segmentation Using K-Means Clustering   
     Description:
 
 This project performs customer segmentation for a supermarket mall using machine learning techniques. Using data on customer demographics, annual income, and spending behavior, customers are grouped into distinct segments using K-Means clustering. The goal is to help marketing teams target the right customers with tailored strategies, improving engagement and sales.
